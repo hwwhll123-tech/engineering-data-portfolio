@@ -1,0 +1,33 @@
+{
+  "status": "concept calculation; not a built or tested gripper",
+  "inputs": {
+    "mass_kg": 2.0,
+    "friction_coefficient": 0.3,
+    "design_safety_factor": 2.5,
+    "pressure_mpa": 0.5,
+    "cylinder_bore_mm": 32.0,
+    "mechanical_efficiency": 0.85
+  },
+  "results": {
+    "required_normal_force_per_finger_n": 81.75000000000001,
+    "cylinder_theoretical_force_n": 402.1238596594935,
+    "usable_force_per_finger_n": 170.90264035528475,
+    "force_ratio": 2.090552175599813,
+    "theoretical_capacity_kg_at_same_safety_factor": 4.181104351199626,
+    "finger_bending_stress_mpa": 28.48377339254745,
+    "finger_tip_deflection_mm": 0.14677628801312698,
+    "static_yield_margin": 8.425849928394461
+  },
+  "finger": {
+    "material": "6061-T6 aluminum",
+    "length_mm": 80.0,
+    "width_mm": 20.0,
+    "height_mm": 12.0
+  },
+  "next_checks": [
+    "friction uncertainty, oil contamination and acceleration",
+    "eccentric load and actual transmission geometry",
+    "guides, mechanical stops and grip confirmation",
+    "pressure-loss protection, prototype and lifetime test"
+  ]
+}

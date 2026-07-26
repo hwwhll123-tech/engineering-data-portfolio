@@ -1,0 +1,62 @@
+{
+  "status": "concept calculation; not a production design",
+  "inputs": {
+    "power_kw": 1.5,
+    "input_rpm": 1440.0,
+    "stage_efficiency": 0.96,
+    "pressure_angle_deg": 20.0
+  },
+  "total_ratio": 12.5,
+  "stages": [
+    {
+      "name": "stage_1",
+      "driver_teeth": 20,
+      "driven_teeth": 70,
+      "module_mm": 2.0,
+      "ratio": 3.5,
+      "output_speed_rpm": 411.42857142857144,
+      "output_torque_nm": 33.425,
+      "pitch_diameter_mm": 40.0,
+      "tangential_force_n": 497.3958333333333,
+      "radial_force_n": 181.03727798136626
+    },
+    {
+      "name": "stage_2",
+      "driver_teeth": 21,
+      "driven_teeth": 75,
+      "module_mm": 2.5,
+      "ratio": 3.5714285714285716,
+      "output_speed_rpm": 115.2,
+      "output_torque_nm": 114.6,
+      "pitch_diameter_mm": 52.5,
+      "tangential_force_n": 1273.3333333333333,
+      "radial_force_n": 463.45543163229763
+    }
+  ],
+  "shafts": [
+    {
+      "shaft": 1,
+      "speed_rpm": 1440.0,
+      "torque_nm": 9.947916666666666,
+      "minimum_diameter_mm": 13.011423245572578
+    },
+    {
+      "shaft": 2,
+      "speed_rpm": 411.42857142857144,
+      "torque_nm": 33.425,
+      "minimum_diameter_mm": 19.488177652436296
+    },
+    {
+      "shaft": 3,
+      "speed_rpm": 115.2,
+      "torque_nm": 114.6,
+      "minimum_diameter_mm": 29.386123346649406
+    }
+  ],
+  "next_checks": [
+    "tooth contact and root fatigue",
+    "shaft fatigue and bearing life",
+    "key connections and housing stiffness",
+    "CAD assembly, drawings, prototype and test"
+  ]
+}
