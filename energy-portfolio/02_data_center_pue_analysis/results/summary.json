@@ -1,9 +1,0 @@
-{
-  "baseline_pue": 1.406,
-  "optimized_pue": 1.305,
-  "baseline_facility_mwh": 5339.1,
-  "optimized_facility_mwh": 4004.7,
-  "facility_energy_saving_mwh": 1334.5,
-  "facility_energy_saving_pct": 25.0,
-  "model_note": "8760-hour synthetic load/weather model; not enterprise telemetry."
-}
