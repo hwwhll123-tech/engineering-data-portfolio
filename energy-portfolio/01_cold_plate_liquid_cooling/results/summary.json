@@ -1,0 +1,7 @@
+{
+  "heat_load_kw": 2.0,
+  "recommended_flow_lpm": 10.0,
+  "recommended_chip_temp_c": 82.31,
+  "recommended_pump_power_w": 140.84,
+  "model_note": "Simplified first-order model using water properties at 20 C."
+}
